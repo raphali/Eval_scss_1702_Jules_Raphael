@@ -1,0 +1,22 @@
+// @use "../abstracts" as *;
+
+.newsletter {
+    margin-top: 10rem;
+    width: 30rem;
+
+    &__text {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    &__input {
+        display: flex;
+        justify-content: center ;
+    }
+
+    &__infos {
+        display: flex;
+        justify-content: center;
+    }
+}

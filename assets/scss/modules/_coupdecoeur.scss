@@ -15,20 +15,45 @@
         display: flex;
         flex-direction: column;
         justify-content: space-evenly;
+
+        h2 {
+            width: 10rem;
+        }
+
+        button {
+            width: 15rem;
+            height: 3rem;
+            border-radius: 0.3rem;
+            border: none;
+            font-size: medium;
+            font-weight: bold;
+        }
+    }
+
+    &__prix {
+        font-weight: bold;
+        font-size: 20;
     }
 
     &__info {
         display: flex;
-        flex-direction: column;
         width: 1rem;
-        &__up {
-            display: flex;
+        &__left {
+            flex-direction: column;
             width: 15rem;
+
+            &__text{
+
+                &__description{
+                    width: 7rem;
+                }
+            }
         }
 
-        &__down {
-            display: flex;
+        &__right {
+            flex-direction: column;
             width: 15rem;
+            margin-left: 10rem;
         }
         
     }

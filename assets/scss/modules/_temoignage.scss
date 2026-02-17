@@ -1,0 +1,47 @@
+// @use "../abstracts" as *;
+
+.temoignage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    margin-top: 10rem;
+
+    &__titre {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        .p {
+            display: flex;
+            align-self: center;
+        }
+    }
+
+    &__bloc {
+        display: flex;
+        flex-direction: row;
+        margin-top: 3rem;
+        justify-content: space-between;
+        width: 62rem;
+
+        &__avis {
+            width: 17rem;
+
+            &__description {
+                margin-top: 1rem;
+            }
+
+            &__infos {
+                display: flex;
+                flex-direction: row;
+                margin-top: 2rem;
+
+                &__pp{
+                    width: 2rem;
+                    height:2rem;
+                    border-radius: 10000%;
+                }
+            }
+        }
+    }
+}

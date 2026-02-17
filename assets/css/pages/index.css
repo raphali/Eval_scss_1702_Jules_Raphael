@@ -50,18 +50,94 @@
   flex-direction: column;
   justify-content: space-evenly;
 }
+.coup-de-coeur__right h2 {
+  width: 10rem;
+}
+.coup-de-coeur__right button {
+  width: 15rem;
+  height: 3rem;
+  border-radius: 0.3rem;
+  border: none;
+  font-size: medium;
+  font-weight: bold;
+}
+.coup-de-coeur__prix {
+  font-weight: bold;
+  font-size: 20;
+}
 .coup-de-coeur__info {
   display: flex;
-  flex-direction: column;
   width: 1rem;
 }
-.coup-de-coeur__info__up {
-  display: flex;
+.coup-de-coeur__info__left {
+  flex-direction: column;
   width: 15rem;
 }
-.coup-de-coeur__info__down {
-  display: flex;
+.coup-de-coeur__info__left__text__description {
+  width: 7rem;
+}
+.coup-de-coeur__info__right {
+  flex-direction: column;
   width: 15rem;
+  margin-left: 10rem;
+}
+
+.temoignage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 70%;
+  margin-top: 10rem;
+}
+.temoignage__titre {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.temoignage__titre .p {
+  display: flex;
+  align-self: center;
+}
+.temoignage__bloc {
+  display: flex;
+  flex-direction: row;
+  margin-top: 3rem;
+  justify-content: space-between;
+  width: 62rem;
+}
+.temoignage__bloc__avis {
+  width: 17rem;
+}
+.temoignage__bloc__avis__description {
+  margin-top: 1rem;
+}
+.temoignage__bloc__avis__infos {
+  display: flex;
+  flex-direction: row;
+  margin-top: 2rem;
+}
+.temoignage__bloc__avis__infos__pp {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 10000%;
+}
+
+.newsletter {
+  margin-top: 10rem;
+  width: 30rem;
+}
+.newsletter__text {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.newsletter__input {
+  display: flex;
+  justify-content: center;
+}
+.newsletter__infos {
+  display: flex;
+  justify-content: center;
 }
 
 /*# sourceMappingURL=index.css.map */
