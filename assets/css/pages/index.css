@@ -1,0 +1,67 @@
+.stepforge {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+}
+.stepforge__titre {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+}
+.stepforge__titre p, .stepforge__titre h2 {
+  display: flex;
+  justify-content: center;
+}
+.stepforge__avantage {
+  display: flex;
+}
+.stepforge__avantage__livraison-rapide, .stepforge__avantage__authenticite, .stepforge__avantage__retour {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 3rem;
+}
+.stepforge__avantage__icon {
+  height: 1rem;
+}
+.stepforge__avantage .p_stepforge {
+  display: flex;
+  align-self: center;
+  width: 75%;
+}
+.stepforge__avantage__livraison-rapide h3, .stepforge__avantage__livraison-rapide p, .stepforge__avantage__livraison-rapide .stepforge__avantage_icon, .stepforge__avantage__authenticite h3, .stepforge__avantage_authenticite p, .stepforge__avantage__authenticite .stepforge__avantage_icon, .stepforge__avantage__retour h3, .stepforge__avantage__retour p, .stepforge__avantage__retour .stepforge__avantage_icon {
+  display: flex;
+  align-self: center;
+}
+
+.coup-de-coeur {
+  display: flex;
+  justify-content: center;
+  margin-top: 10rem;
+}
+.coup-de-coeur #img {
+  width: 20%;
+}
+.coup-de-coeur__right {
+  margin-left: 3rem;
+  width: 25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.coup-de-coeur__info {
+  display: flex;
+  flex-direction: column;
+  width: 1rem;
+}
+.coup-de-coeur__info__up {
+  display: flex;
+  width: 15rem;
+}
+.coup-de-coeur__info__down {
+  display: flex;
+  width: 15rem;
+}
+
+/*# sourceMappingURL=index.css.map */

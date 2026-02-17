@@ -1,0 +1,22 @@
+.red {
+    background: #D7263D;
+}
+
+.black {
+    background: #02182B;
+}
+
+.grey {
+    color: grey;
+}
+
+.white {
+    color: white;
+}
+
+body {
+    background-color: #02182B;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

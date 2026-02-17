@@ -1,0 +1,49 @@
+// @use "../abstracts" as *;
+
+.stepforge {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+
+    &__titre {
+        display: flex;
+        flex-direction: column;
+        align-self: center;
+    }
+
+    &__titre p, &__titre h2 {
+        display: flex;
+        justify-content: center;
+    }
+
+    &__avantage {
+        display: flex;
+
+        &__livraison-rapide,
+        &__authenticite,
+        &__retour {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 3rem;
+        }
+
+        &__icon {
+            height: 1rem;
+        }
+        
+        .p_stepforge {
+            display: flex;
+            align-self: center;
+            width: 75%;
+        }
+        
+        &__livraison-rapide h3, &__livraison-rapide p, &__livraison-rapide .stepforge__avantage_icon,
+        &__authenticite h3, &_authenticite p, &__authenticite .stepforge__avantage_icon,
+        &__retour h3, &__retour p, &__retour .stepforge__avantage_icon {
+            display: flex;
+            align-self: center;
+        }
+    }
+}

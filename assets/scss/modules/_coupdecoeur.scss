@@ -1,0 +1,36 @@
+// @use "../abstracts" as *;
+
+.coup-de-coeur {
+    display: flex;
+    justify-content: center;
+    margin-top: 10rem;
+
+    #img {
+        width: 20%;
+    }
+
+    &__right {
+        margin-left: 3rem;
+        width: 25rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        width: 1rem;
+        &__up {
+            display: flex;
+            width: 15rem;
+        }
+
+        &__down {
+            display: flex;
+            width: 15rem;
+        }
+        
+    }
+    
+}
